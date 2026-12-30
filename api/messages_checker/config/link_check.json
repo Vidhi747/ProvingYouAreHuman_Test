@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "module": "messages.link_check",
+  "confidence": 0.85,
+  "max_urls_per_check": 5,
+  "safe_browsing": {
+    "name": "safe_browsing",
+    "timeout_seconds": 3.0
+  },
+  "lookalike": {
+    "name": "lookalike_domain",
+    "critical_score": 0.88,
+    "warning_score": 0.72
+  },
+  "text": {
+    "name": "urgency_language",
+    "score": 0.58
+  },
+  "critical_flag_floor": 0.72,
+  "unable_score": 0.5
+}

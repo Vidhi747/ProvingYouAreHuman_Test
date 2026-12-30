@@ -1,0 +1,2 @@
+# FastAPI/Starlette TestClient dependency (Starlette 1.11.2 requires httpx2>=2.0.0).
+httpx2==2.18.2

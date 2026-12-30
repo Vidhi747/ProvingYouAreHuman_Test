@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Brand warm obsidian / gallery white surface tokens */
+  --color-obsidian: #0e0d0c;
+  --color-espresso: #171311;
+  --color-charcoal: #221d1a;
+  --color-stone-warm: #f6f4f0;
+  --color-ink: #141210;
+  --color-muted: #5c5752;
+  --color-hairline: #e6e2dc;
+
+  /* Unified Verification Status Tokens (Verify / Review / Reject) */
+  --color-verify: #16a34a;
+  --color-verify-deep: #15803d;
+  --color-verify-tint: #ecfdf3;
+  --color-verify-border: #bbf7d0;
+  --color-verify-dark-tint: rgba(22, 163, 74, 0.14);
+
+  --color-review: #d97706;
+  --color-review-deep: #b45309;
+  --color-review-tint: #fffbeb;
+  --color-review-border: #fde68a;
+  --color-review-dark-tint: rgba(217, 119, 6, 0.15);
+
+  --color-reject: #dc2626;
+  --color-reject-deep: #b91c1c;
+  --color-reject-tint: #fef2f2;
+  --color-reject-border: #fecaca;
+  --color-reject-dark-tint: rgba(220, 38, 38, 0.15);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button, a {
+    outline-color: #141210;
+  }
+}
+
+/* Smooth focus rings for WCAG AA accessibility */
+:focus-visible {
+  outline: 2px solid #9a7b5c;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle halftone dot ring backdrop for footer portrait medallion */
+.medallion-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.28) 1px, transparent 1px);
+  background-size: 9px 9px;
+  mask-image: radial-gradient(circle, transparent 42%, black 52%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle, transparent 42%, black 52%, transparent 72%);
+}

@@ -1,0 +1,32 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.env
+*.db
+*.sqlite3
+*.pem
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.py[cod]
+
+# Model checkpoints (large, downloaded locally; never commit)
+*.pth
+*.model
+*.task
+api/image_checker/weights/
+api/messages_checker/model/*.onnx
+
+# Test and download directories
+test_videos/
+test_data/
+downloads/
+api/messages_checker/eval/data/

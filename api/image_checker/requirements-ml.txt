@@ -1,0 +1,11 @@
+# Optional ML dependencies for the UniversalFakeDetect detector.
+# Install only when you want real image-model inference:
+#   python -m pip install -r api/image_checker/requirements-ml.txt
+#   python -m pip install --no-deps "git+https://github.com/openai/CLIP.git"
+# OpenAI CLIP is installed from its GitHub repository; the PyPI "clip"
+# package is a different project and must not be used.
+torch==2.16.0
+torchvision==0.29.2
+ftfy==6.3.1
+regex==2026.12.28
+tqdm==4.70.2

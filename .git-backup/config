@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = https://github.com/super30cohort3/ProvingYouAreHuman_McGonagall_CS30.git
+	fetch = +refs/heads/*:refs/remotes/origin/*

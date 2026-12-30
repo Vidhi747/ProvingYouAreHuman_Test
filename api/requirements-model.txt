@@ -1,0 +1,5 @@
+# Optional CPU model runtime for the Detection Engine.
+# Install after the base requirements; keep this separate from frontend packages.
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+torch==2.8.0

@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "module": "detection.image",
+  "max_upload_bytes": 10485760,
+  "allowed_mime_types": ["image/jpeg", "image/png", "image/webp"],
+  "allowed_formats": ["JPEG", "PNG", "WEBP"],
+  "max_pixels": 25000000,
+  "ensemble": {
+    "base_confidence": 0.35,
+    "model_weight": 0.55,
+    "forensics_weight": 0.30,
+    "metadata_weight": 0.15,
+    "unavailable_signal_penalty": 0.10,
+    "min_confidence": 0.10,
+    "max_confidence": 0.95
+  },
+  "models": {
+    "universal_fake_detect": {
+      "enabled": true,
+      "backend": "universal_fake_detect",
+      "arch": "CLIP:ViT-L/14",
+      "backbone_weights_path": "api/image_checker/weights/ViT-L-14.pt",
+      "fc_weights_path": "api/image_checker/weights/fc_weights.pth",
+      "device": "cpu",
+      "lazy_load": true
+    },
+    "community_forensics": {
+      "enabled": false,
+      "backend": "community_forensics",
+      "note": "Stub adapter only; not implemented in Stage 4."
+    }
+  }
+}

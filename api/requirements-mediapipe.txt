@@ -1,0 +1,2 @@
+# Optional isolated MediaPipe runtime.
+mediapipe==0.10.31

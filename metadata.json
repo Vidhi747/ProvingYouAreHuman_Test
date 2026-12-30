@@ -1,0 +1,6 @@
+{
+  "name": "Proving You Are Human",
+  "description": "Real-time human verification and deepfake detection SaaS platform for live video calls, liveness checks, message screening, and signed verdict validation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
